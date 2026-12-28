@@ -142,6 +142,10 @@ MP4, MOV, AVI, MKV, WebM, FLV, WMV, M4V, MPEG, MPG
 - **Architecture**: AppImage builds are x86_64 only. ARM builds require building on ARM hardware
 - **glibc compatibility**: AppImage works on systems with glibc >= the build machine's version
 
+## Support
+
+This project is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/jrazon). Thank you!
+
 ## License
 
 MIT
